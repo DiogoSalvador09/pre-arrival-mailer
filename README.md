@@ -31,4 +31,4 @@ flowchart LR
 
 PowerShell 5.1 · Outlook automation · Canary API · Node + Playwright for the login session · watched by the [Always-Up Fleet](https://github.com/DiogoSalvador09/always-up-bots), which logs it back in when its session expires.
 
-Part of the toolset I built for the hotel team I work on. More on [my profile](https://github.com/DiogoSalvador09).
+Built by [Diogo Salvador](https://github.com/DiogoSalvador09).
